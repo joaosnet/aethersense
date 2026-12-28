@@ -54,6 +54,19 @@
 
 ## Demostración del Sistema en Funcionamiento
 
+### Concepto: cómo funciona en una habitación
+La luz y el aire acondicionado siguen encendidos mientras hay alguien en la habitación. En caso de duda, el sensor no apaga nada. Solo los apaga cuando la habitación está vacía.
+
+<p align="center">
+  <img src="docs/images/concept_use_en.gif" alt="Animación de concepto: una persona sentada sale de la habitación, y la luz y el aire acondicionado se apagan" width="100%">
+</p>
+
+<p align="center">
+  <img src="docs/images/concept_assembly_en.gif" alt="Animación de concepto: placa, ventana infrarroja y tapa entrando en la carcasa" width="100%">
+</p>
+
+> Renders 3D de concepto. El dispositivo con carcasa aún no se ha fabricado ni probado y aún no está a la venta. La persona y la casa son ficticias. Animaciones con textos en inglés.
+
 ### 1. Vista Operativa (Panel de Cliente)
 Plano interactivo con ubicación estimada en tiempo real, mapa de calor de presencia, conteo de ocupación y zonas configurables para automatización:
 

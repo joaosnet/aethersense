@@ -54,6 +54,19 @@
 
 ## System-Showcase
 
+### Konzept: So funktioniert es in einem Raum
+Licht und Klimaanlage bleiben an, solange jemand im Raum ist. Im Zweifel schaltet der Sensor nichts aus. Er schaltet sie erst aus, wenn der Raum leer ist.
+
+<p align="center">
+  <img src="docs/images/concept_use_en.gif" alt="Konzeptanimation: Eine Person verlässt den Raum, danach gehen Licht und Klimaanlage aus" width="100%">
+</p>
+
+<p align="center">
+  <img src="docs/images/concept_assembly_en.gif" alt="Konzeptanimation: Platine, Infrarotfenster und Deckel werden in das Gehäuse eingesetzt" width="100%">
+</p>
+
+> 3D-Konzeptbilder. Das Gerät mit Gehäuse wurde noch nicht hergestellt oder getestet und wird noch nicht verkauft. Person und Wohnung sind fiktiv. Texte in den Animationen auf Englisch.
+
 ### 1. Operatives Echtzeit-Dashboard
 Interaktiver Grundriss mit Echtzeit-Positionsschätzung, Präsenz-Heatmap, Belegungszählung und konfigurierbaren Automatisierungszonen:
 

@@ -54,6 +54,19 @@ O **AetherSense** é uma plataforma aberta de sensoriamento espacial e automaç�
 
 ## Demonstração do Sistema em Operação
 
+### Conceito: como funciona num cômodo
+A luz e o ar-condicionado ficam ligados enquanto há alguém no cômodo. Na dúvida, o sensor não desliga nada. Só desliga quando o cômodo está vazio.
+
+<p align="center">
+  <img src="docs/images/concept_use_pt.gif" alt="Animação de conceito: uma pessoa sentada sai do cômodo, e a luz e o ar-condicionado desligam" width="100%">
+</p>
+
+<p align="center">
+  <img src="docs/images/concept_assembly_pt.gif" alt="Animação de conceito: placa, janela infravermelha e tampa entrando na caixa" width="100%">
+</p>
+
+> Renderizações 3D de conceito. O aparelho com caixa ainda não foi fabricado nem testado e ainda não está à venda. A pessoa e a casa são fictícias.
+
 ### 1. Visão Operacional (Dashboard Cliente)
 Planta baixa interativa com localização estimada em tempo real, mapa de calor de presença, contagem de ocupação e zonas delimitadas para automação:
 

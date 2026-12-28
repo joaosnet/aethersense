@@ -52,6 +52,19 @@
 
 ## System Showcase
 
+### Concept: How It Works in a Room
+The light and air conditioner stay on while someone is in the room. When the sensor is not sure, it turns nothing off. It only turns them off when the room is empty.
+
+<p align="center">
+  <img src="docs/images/concept_use_en.gif" alt="Concept animation: a person sits in a room, leaves, and the light and AC turn off" width="100%">
+</p>
+
+<p align="center">
+  <img src="docs/images/concept_assembly_en.gif" alt="Concept animation: board, infrared window and lid going into the enclosure" width="100%">
+</p>
+
+> 3D concept renders. The enclosed device has not been manufactured or tested yet and is not for sale yet. The person and the home are fictional.
+
 ### 1. Real-Time Operational Dashboard
 Displays the interactive floorplan with real-time spatial tracking, presence heatmaps, occupancy estimation, and configurable automation zones:
 
